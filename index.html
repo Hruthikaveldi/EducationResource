@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+    <title>My Blog</title>
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        // Function to toggle visibility of the detailed sections
+        function toggleBlogDetails(blogId) {
+            const blogSection = document.getElementById(blogId);
+            // Toggle the display between block (visible) and none (hidden)
+            if (blogSection.style.display === "none" || blogSection.style.display === "") {
+                blogSection.style.display = "block";
+            } else {
+                blogSection.style.display = "none";
+            }
+        }
+    </script>
+</head>
+<body>
+    <header>
+        <h1>Welcome to My Blog</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <article class="blog-item">
+            <div class="blog-content">
+                <h2>Blog Title 1: The Journey to Learning Web Development</h2>
+                <p>This is a short description for the first blog post, where we discuss the journey of learning web development...</p>
+                <a href="javascript:void(0);" class="read-more" onclick="toggleBlogDetails('blog1')">Read More</a>
+            </div>
+        </article>
+        
+        <!-- Detailed section at the bottom -->
+        <section id="blog1" class="blog-details" style="display:none;">
+            <h2>The Journey to Learning Web Development</h2>
+            <p>Learning web development is an exciting and challenging journey. Whether you’re a beginner or an experienced developer, there’s always something new to learn. In this post, we will explore some essential tips and best practices for getting started with web development, including:</p>
+            <ul>
+                <li><strong>HTML & CSS</strong>: The foundation of web pages.</li>
+                <li><strong>Responsive Design</strong>: Making sure your website looks good on all devices.</li>
+                <li><strong>JavaScript</strong>: Adding interactivity to your web pages.</li>
+                <li><strong>Version Control (Git)</strong>: Keeping track of changes in your code.</li>
+            </ul>
+            <p>Once you have a solid understanding of the basics, you can dive deeper into frameworks like React, Vue, or Angular for building dynamic web applications. The world of web development is vast and ever-evolving, and there's always room for growth. Keep learning and experimenting!</p>
+            <p>In the next blog post, we will dive into some popular tools that every web developer should know about. Stay tuned!</p>
+        </section>
+        
+        <article class="blog-item">
+            <div class="blog-content">
+                <h2>Blog Title 2: Tips for Enhancing Your Productivity as a Developer</h2>
+                <p>This blog will give you some productivity hacks to streamline your coding process and work more efficiently...</p>
+                <a href="javascript:void(0);" class="read-more" onclick="toggleBlogDetails('blog2')">Read More</a>
+            </div>
+        </article>
+        
+        <!-- Detailed section at the bottom -->
+        <section id="blog2" class="blog-details" style="display:none;">
+            <h2>Tips for Enhancing Your Productivity as a Developer</h2>
+            <p>As a developer, staying productive is key to maintaining progress and meeting deadlines. Here are some productivity tips that can help you work smarter:</p>
+            <ul>
+                <li><strong>Use a Code Editor that Suits Your Style</strong>: Popular options include VS Code, Sublime Text, and Atom.</li>
+                <li><strong>Master Keyboard Shortcuts</strong>: Speed up your workflow by using shortcuts instead of the mouse.</li>
+                <li><strong>Set Up Version Control Early</strong>: Make a habit of using Git from the start to keep your projects organized.</li>
+                <li><strong>Take Regular Breaks</strong>: Following the Pomodoro technique helps maintain focus and avoid burnout.</li>
+            </ul>
+            <p>By implementing these small changes in your routine, you’ll be able to streamline your development process and reduce unnecessary distractions. Productivity is all about finding the balance between speed and quality—don't sacrifice the latter for the former!</p>
+        </section>
+        
+        <article class="blog-item">
+            <div class="blog-content">
+                <h2>Blog Title 3: Best Practices for Writing Clean, Maintainable Code</h2>
+                <p>This post covers best practices that will help you write clean, readable, and maintainable code...</p>
+                <a href="javascript:void(0);" class="read-more" onclick="toggleBlogDetails('blog3')">Read More</a>
+            </div>
+        </article>
+        
+        <!-- Detailed section at the bottom -->
+        <section id="blog3" class="blog-details" style="display:none;">
+            <h2>Best Practices for Writing Clean, Maintainable Code</h2>
+            <p>Writing clean code is essential for the long-term success of any project. Whether you're working solo or with a team, following best practices can help you write code that is easier to understand, debug, and extend. Here are some important tips:</p>
+            <ul>
+                <li><strong>Use Descriptive Variable and Function Names</strong>: Names should clearly convey their purpose.</li>
+                <li><strong>Write Small, Modular Functions</strong>: Avoid long, complicated functions—break them into smaller, reusable chunks.</li>
+                <li><strong>Document Your Code</strong>: Even if your code is self-explanatory, it’s good to leave comments explaining the logic.</li>
+                <li><strong>Follow Consistent Formatting</strong>: Stick to a consistent coding style for readability—indentation, spaces, and naming conventions matter.</li>
+            </ul>
+            <p>By following these practices, you'll improve the maintainability of your code and make it easier for others to collaborate on your project. Clean code isn’t just about looking pretty—it’s about making your codebase more efficient and reducing future headaches!</p>
+        </section>
+        
+    </main>
+
+    <footer>
+        <p>&copy; 2025 My Blog. All Rights Reserved.</p>
+    </footer>
+=======
+>>>>>>> 6dcf58e17fc5dfe8064a870e1f8d368d198fb4c4
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Study Resources</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Study Resources</h1>
+            <p>Your ultimate guide to learning tools</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="resources">
+            <h2>Recommended Resources</h2>
+            <ul>
+                <li>
+                    <a href="https://www.khanacademy.org" target="_blank">
+                        <div class="resource-item">
+                            <h3>Khan Academy</h3>
+                            <p>Free courses for all subjects</p>
+                        </div>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.coursera.org" target="_blank">
+                        <div class="resource-item">
+                            <h3>Coursera</h3>
+                            <p>Explore courses from top universities</p>
+                        </div>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.edx.org" target="_blank">
+                        <div class="resource-item">
+                            <h3>edX</h3>
+                            <p>World-class education for free</p>
+                        </div>
+                    </a>
+                </li>
+                
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Hruthika | All Rights Reserved</p>
+        </div>
+    </footer>
+
+<<<<<<< HEAD
+=======
+>>>>>>> a6e6ef7364b2fa8dfa11e6771adde59fabaa2b09
+>>>>>>> 6dcf58e17fc5dfe8064a870e1f8d368d198fb4c4
+</body>
+</html>
